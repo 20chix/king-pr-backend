@@ -1,2 +1,11 @@
-# king-pr-backend
-King PR showcase demo: server-side application and business logic
+# King PR Backend
+
+Public sample repository for showcasing King PR's GitHub workspace. This is demonstration content, not a production service.
+
+## Purpose
+
+server-side application and business logic
+
+## Repository status
+
+A small documentation change is open as a sample pull request. The demo CI workflow checks the repository README and whitespace.
